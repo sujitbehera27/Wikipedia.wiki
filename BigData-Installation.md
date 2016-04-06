@@ -44,6 +44,19 @@ sudo /etc/init.d/networking restart
 sudo restart ssh
 SET 
 SET UP
+ssh-keygen
+cat id_rsa.pub >> authorized_keys
+chmod 700 ~/.ssh
+
+chmod 600 ~/.ssh/authorized_keys
+
+cd /etc/apt/sources.list.d/
+wget http://public-repo-1.hortonworks.com/ambari/ubuntu12/1.x/updates/1.7.0/ambari.list
+apt-key adv --recv-keys --keyserver keyserver.ubuntu.com B9733A7A07513CAD
+apt-get update
+apt-get install ambari-server
+
 REF:
 http://www.lowlevelmanager.com/2011/09/fix-linux-dns-issues-with-local.html
+http://superuser.com/questions/704785/ping-cant-resolve-hostname-but-nslookup-can
 http://dataminded.be/blog/how-install-hortonworks-hdp-22-ubuntu-1204
