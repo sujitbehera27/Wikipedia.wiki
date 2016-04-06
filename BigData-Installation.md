@@ -56,6 +56,7 @@ sudo apt-key adv --recv-keys --keyserver keyserver.ubuntu.com B9733A7A07513CAD
 sudo apt-get update
 sudo apt-get install ambari-server
 apt-get install ntp
+service ntp restart
 REF:
 http://www.lowlevelmanager.com/2011/09/fix-linux-dns-issues-with-local.html
 http://superuser.com/questions/704785/ping-cant-resolve-hostname-but-nslookup-can
