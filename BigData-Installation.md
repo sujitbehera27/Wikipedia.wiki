@@ -51,10 +51,10 @@ chmod 700 ~/.ssh
 chmod 600 ~/.ssh/authorized_keys
 
 cd /etc/apt/sources.list.d/
-wget http://public-repo-1.hortonworks.com/ambari/ubuntu12/1.x/updates/1.7.0/ambari.list
-apt-key adv --recv-keys --keyserver keyserver.ubuntu.com B9733A7A07513CAD
-apt-get update
-apt-get install ambari-server
+sudo wget --output-document=/etc/apt/sources.list.d/ambari.list http://public-repo-1.hortonworks.com/ambari/ubuntu12/2.x/updates/2.0.1/ambari.list
+sudo apt-key adv --recv-keys --keyserver keyserver.ubuntu.com B9733A7A07513CAD
+sudo apt-get update
+sudo apt-get install ambari-server
 
 REF:
 http://www.lowlevelmanager.com/2011/09/fix-linux-dns-issues-with-local.html
