@@ -26,8 +26,10 @@ Step 3: Open Port in Iptable
 
 If you are using iptables to secure your server, use following command to open port for SSH access.
 
-# iptables -A INPUT -s 192.168.1.0/24 -p tcp --dport 22 -j ACCEPT
+# iptables -A INPUT -s 192.168.0.19/24 -p tcp --dport 22 -j ACCEPT
+https://docs.hortonworks.com/HDPDocuments/Ambari-2.2.0.0/bk_Installing_HDP_AMB/content/_set_up_password-less_ssh.html
 
+http://docs.hortonworks.com/HDPDocuments/Ambari-2.1.0.0/bk_Installing_HDP_AMB/content/_download_the_ambari_repo_lnx6.html
 ref:
 https://support.rackspace.com/how-to/centos-hostname-change/
 
