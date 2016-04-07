@@ -35,3 +35,12 @@ https://support.rackspace.com/how-to/centos-hostname-change/
 
 debug for non connetivity
 https://ambari.apache.org/1.2.4/installing-hadoop-using-ambari/content/ambari-chap1-5-7.html
+
+UNINSTALL--
+
+yum erase ambari-server
+rm -rf /var/lib/ambari-server
+rm -rf /var/run/ambari-server
+rm -rf /usr/lib/amrbari-server
+
+yum install ambari-server
