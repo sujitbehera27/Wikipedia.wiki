@@ -33,3 +33,5 @@ http://docs.hortonworks.com/HDPDocuments/Ambari-2.1.0.0/bk_Installing_HDP_AMB/co
 ref:
 https://support.rackspace.com/how-to/centos-hostname-change/
 
+debug for non connetivity
+https://ambari.apache.org/1.2.4/installing-hadoop-using-ambari/content/ambari-chap1-5-7.html
