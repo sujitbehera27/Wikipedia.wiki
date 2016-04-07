@@ -22,6 +22,31 @@ After installing openssh latest rpm packages, start the service using following 
 # service sshd start
 # chkconfig sshd on
 
+[root@lab01 ~]# vim /etc/selinux/config
+setenforce 0
+/etc/init.d/iptables stop
+[root@lab01 ~]# cat /etc/yum/pluginconf.d/refresh-packagekit.conf
+[main]
+enabled=0
+
+yum install ntpd
+[root@lab02 ~]# chkconfig ntpd on
+[root@lab02 ~]# service ntpd restart 
+
+
+# This file controls the state of SELinux on the system.
+# SELINUX= can take one of these three values:
+#	enforcing - SELinux security policy is enforced.
+#	permissive - SELinux prints warnings instead of enforcing.
+#	disabled - SELinux is fully disabled.
+#SELINUX=enforcing
+SELINUX=disabled
+# SELINUXTYPE= type of policy in use. Possible values are:
+#	targeted - Only targeted network daemons are protected.
+#	strict - Full SELinux protection.
+SELINUXTYPE=targeted
+
+
 Step 3: Open Port in Iptable
 
 If you are using iptables to secure your server, use following command to open port for SSH access.
@@ -44,3 +69,5 @@ rm -rf /var/run/ambari-server
 rm -rf /usr/lib/amrbari-server
 
 yum install ambari-server
+
+https://hadoopjournal.wordpress.com/2015/07/25/hadoop-cluster-setup-ambari-installation-and-configuring-metastore-database/
