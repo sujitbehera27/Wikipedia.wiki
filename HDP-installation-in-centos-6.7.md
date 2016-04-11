@@ -79,3 +79,4 @@ http://tecadmin.net/install-google-chrome-in-centos-rhel-and-fedora/#
 HUE
 
 /etc/init.d/hue restart
+http://gethue.com/hadoop-hue-3-on-hdp-installation-tutorial/
