@@ -71,3 +71,5 @@ rm -rf /usr/lib/amrbari-server
 yum install ambari-server
 
 https://hadoopjournal.wordpress.com/2015/07/25/hadoop-cluster-setup-ambari-installation-and-configuring-metastore-database/
+
+http://tecadmin.net/install-google-chrome-in-centos-rhel-and-fedora/#
